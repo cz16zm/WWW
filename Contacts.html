@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuantMethods - Contact</title>
+  <link rel="stylesheet" href="css/quantmethods.css">
+  <script src="js/layout.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <article>
+      <div id="success-banner" class="success-banner" role="status">
+        Thank you! Your message has been sent successfully. We will get back to you shortly.
+      </div>
+
+      <h1>Contact Us</h1>
+      <p>
+        We welcome feedback on QMS and QMC! Use the contact form below or send department inquiries directly.
+      </p>
+
+      <p>
+        Have you used the browser-based QMS application? Share your thoughts via the
+        <a href="Survey.html">User Feedback Survey</a>.
+      </p>
+
+      <div class="contact-card">
+        <h2>Send Us a Message</h2>
+        <form action="process-form.php" method="POST">
+          <input type="hidden" name="form_type" value="contact">
+
+          <div class="form-group">
+            <label for="department">Select Department:</label>
+            <select id="department" name="department">
+              <option value="webmaster@quantmethods.com">General Information / Webmaster</option>
+              <option value="marketing@quantmethods.com">Business / Marketing &amp; Courseware</option>
+              <option value="support@quantmethods.com">Technical Support</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required placeholder="e.g., Jane Doe">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="e.g., jane@university.edu">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Type your comments or questions here..."></textarea>
+          </div>
+
+          <div class="action-row" style="text-align: left; margin-bottom: 0;">
+            <button type="submit" class="btn btn-primary">Send Message &rarr;</button>
+          </div>
+        </form>
+      </div>
+
+      <h2>Direct Department Addresses</h2>
+      <p><strong>General Information:</strong> webmaster@quantmethods.com</p>
+      <p><strong>Business / Marketing:</strong> marketing@quantmethods.com</p>
+      <p><strong>Technical Support:</strong> support@quantmethods.com</p>
+    </article>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

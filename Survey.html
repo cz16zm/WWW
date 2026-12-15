@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuantMethods - User Feedback Survey</title>
+  <link rel="stylesheet" href="css/quantmethods.css">
+  <script src="js/layout.js" defer></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <article>
+      <div id="success-banner" class="success-banner" role="status">
+        Thank you for your survey! We may follow up with additional questions.
+      </div>
+
+      <h1>QMS User Feedback Survey</h1>
+      <p>
+        Your insights help guide ongoing improvements to QMS and QMC. Please share your experience below.
+      </p>
+
+      <form action="process-form.php" method="POST">
+        <input type="hidden" name="form_type" value="survey">
+
+        <div class="form-group">
+          <label for="user-info">Your Name / Institution (Optional):</label>
+          <input type="text" id="user-info" name="Name_or_Institution" placeholder="e.g., Dr. Jane Doe, University">
+        </div>
+
+        <div class="form-group">
+          <label for="user-email">Your Email Address (Required):</label>
+          <input type="email" id="user-email" name="user_email" required placeholder="e.g., jane@university.edu">
+        </div>
+
+        <h2 class="bar">Overall Evaluations</h2>
+
+        <div class="form-group">
+          <label for="usability">Overall Usability (1 to 10):</label>
+          <div class="slider-container">
+            <input type="range" id="usability" name="Overall_Usability" min="1" max="10" value="8" oninput="this.nextElementSibling.value = this.value">
+            <output style="font-weight: 600; min-width: 1.5rem; text-align: center;">8</output>
+          </div>
+          <div class="slider-labels">
+            <span>1 (Poor)</span>
+            <span>10 (Exceptional)</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="teaching">Fitness as a Teaching Tool (1 to 10):</label>
+          <div class="slider-container">
+            <input type="range" id="teaching" name="Fitness_As_Teaching_Tool" min="1" max="10" value="8" oninput="this.nextElementSibling.value = this.value">
+            <output style="font-weight: 600; min-width: 1.5rem; text-align: center;">8</output>
+          </div>
+          <div class="slider-labels">
+            <span>1 (Ineffective)</span>
+            <span>10 (Outstanding)</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="intuitiveness">Intuitiveness &amp; Ease of Use (1 to 10):</label>
+          <div class="slider-container">
+            <input type="range" id="intuitiveness" name="Intuitiveness_Ease_Of_Use" min="1" max="10" value="8" oninput="this.nextElementSibling.value = this.value">
+            <output style="font-weight: 600; min-width: 1.5rem; text-align: center;">8</output>
+          </div>
+          <div class="slider-labels">
+            <span>1 (Complex)</span>
+            <span>10 (Very Intuitive)</span>
+          </div>
+        </div>
+
+        <h2 class="bar">Detailed Recommendations</h2>
+
+        <div class="form-group">
+          <label for="improvements">Recommendations for Improvement:</label>
+          <textarea id="improvements" name="Recommendations_For_Improvement" rows="4" placeholder="What features or workflow improvements would you like to see?"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="ai-feedback">AI Integration &amp; Expansion Interest:</label>
+          <textarea id="ai-feedback" name="AI_Integration_Feedback" rows="4" placeholder="How are you using AI-assisted insights, and what capabilities would help most?"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="models">Guidance on Next Models to Deploy:</label>
+          <textarea id="models" name="Next_Models_Guidance" rows="4" placeholder="Which operations research or management science models or course modules should be prioritized?"></textarea>
+        </div>
+
+        <div class="action-row">
+          <button type="submit" class="btn btn-primary">Submit Survey &rarr;</button>
+        </div>
+      </form>
+    </article>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
